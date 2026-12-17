@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": "2.9.1",
-  "started_at": "2026-12-17T05:52:40.583124+00:00",
+  "started_at": "2026-12-17T05:59:21.349147+00:00",
   "trigger": "workflow_dispatch",
-  "run_id": "49987142234",
+  "run_id": "49988041139",
   "years_ok": [
     2026,
     2025,
@@ -19,9 +19,9 @@
     "2025-05"
   ],
   "capacity_blocked": false,
-  "requested_issue": null,
+  "requested_issue": "2025-05",
   "ocr_requested": true,
-  "finished_at": "2026-12-17T05:52:43.460846+00:00",
+  "finished_at": "2026-12-17T05:59:25.386122+00:00",
   "result": "partial",
   "errors": 1,
   "total": 25,
