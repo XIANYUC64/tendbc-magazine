@@ -372,7 +372,7 @@
     "id": "2024-10",
     "ready": true,
     "pages": 34,
-    "ocrPages": 1,
+    "ocrPages": 34,
     "manifest": "issues/2024-10/issue.json",
     "preview": "issues/2024-10/001.webp"
   }

@@ -1,0 +1,32 @@
+{
+  "schema": 1,
+  "version": "2.9.1",
+  "started_at": "2026-12-17T03:04:38.059389+00:00",
+  "trigger": "workflow_dispatch",
+  "run_id": "49964502731",
+  "years_ok": [
+    2026,
+    2025,
+    2024
+  ],
+  "years_failed": [],
+  "catalog_ok": true,
+  "attempted": [
+    "2024-10"
+  ],
+  "converted": [
+    "2024-10"
+  ],
+  "failed": [],
+  "capacity_blocked": false,
+  "requested_issue": "2024-10",
+  "ocr_requested": true,
+  "finished_at": "2026-12-17T03:08:04.579089+00:00",
+  "result": "ok",
+  "errors": 0,
+  "total": 25,
+  "ready": 1,
+  "new_issues": [],
+  "newly_ready": [],
+  "last_success_at": "2026-12-17T03:08:04.579089+00:00"
+}
