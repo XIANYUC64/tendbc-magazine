@@ -1,32 +1,42 @@
 {
   "schema": 1,
   "version": "2.9.1",
-  "started_at": "2026-12-17T03:04:38.059389+00:00",
+  "started_at": "2026-12-17T03:25:02.758502+00:00",
   "trigger": "workflow_dispatch",
-  "run_id": "49964502731",
-  "years_ok": [
-    2026,
-    2025,
-    2024
-  ],
+  "run_id": "49967360240",
+  "years_ok": [],
   "years_failed": [],
-  "catalog_ok": true,
+  "catalog_ok": false,
   "attempted": [
-    "2024-10"
+    "2026-10",
+    "2026-09",
+    "2026-08",
+    "2026-07",
+    "2026-06"
   ],
   "converted": [
-    "2024-10"
+    "2026-10",
+    "2026-09",
+    "2026-08",
+    "2026-07",
+    "2026-06"
   ],
   "failed": [],
   "capacity_blocked": false,
-  "requested_issue": "2024-10",
+  "requested_issue": null,
   "ocr_requested": true,
-  "finished_at": "2026-12-17T03:08:04.579089+00:00",
-  "result": "ok",
-  "errors": 0,
+  "finished_at": "2026-12-17T03:42:53.753101+00:00",
+  "result": "failed",
+  "errors": 1,
   "total": 25,
-  "ready": 1,
+  "ready": 6,
   "new_issues": [],
-  "newly_ready": [],
+  "newly_ready": [
+    "2026-10",
+    "2026-09",
+    "2026-08",
+    "2026-07",
+    "2026-06"
+  ],
   "last_success_at": "2026-12-17T03:08:04.579089+00:00"
 }
