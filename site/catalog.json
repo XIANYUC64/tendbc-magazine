@@ -393,9 +393,11 @@
     "bookId": "df_15937",
     "sourceType": "DearFlip",
     "id": "2024-11",
-    "ready": false,
-    "pages": 0,
-    "ocrPages": 0
+    "ready": true,
+    "pages": 36,
+    "ocrPages": 36,
+    "manifest": "issues/2024-11/issue.json",
+    "preview": "issues/2024-11/001.webp"
   },
   {
     "year": 2024,
