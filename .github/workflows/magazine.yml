@@ -1,0 +1,88 @@
+name: 十方月刊同步及發布
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: '本次最多轉換期數（0 只發布現有資料；1–5 逐批）'
+        default: '2'
+        type: choice
+        options: ['0','1','2','3','5']
+      ocr:
+        description: '轉換未校對 OCR 大字文字（較慢）'
+        default: false
+        type: boolean
+      issue:
+        description: '選填：指定刊期 YYYY-MM'
+        type: string
+      refresh:
+        description: '強制重新轉換指定刊期（用於官網同網址更新）'
+        default: false
+        type: boolean
+  schedule:
+    - cron: '23 19 * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: tendbc-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install renderer and OCR
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-chi-tra tesseract-ocr-chi-tra-vert
+          pip install -r requirements.txt
+      - name: Sync and convert
+        env:
+          LIMIT: ${{ inputs.limit || '2' }}
+          OCR: ${{ github.event_name == 'schedule' || inputs.ocr }}
+          ISSUE: ${{ inputs.issue }}
+          REFRESH: ${{ inputs.refresh }}
+        shell: bash
+        run: |
+          args=(--limit "$LIMIT")
+          if [[ "$LIMIT" == "0" ]]; then args+=(--offline); fi
+          if [[ "$OCR" == 'true' ]]; then args+=(--ocr); fi
+          if [[ -n "$ISSUE" ]]; then [[ "$ISSUE" =~ ^20[0-9]{2}-(0[1-9]|1[0-2])$ ]] || exit 1; args+=(--issue "$ISSUE"); fi
+          if [[ "$REFRESH" == 'true' && -n "$ISSUE" ]]; then args+=(--refresh); fi
+          python tools/build.py "${args[@]}"
+      - name: Commit magazine data and sync record
+        run: |
+          git config user.name 'tendbc-magazine[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add site
+          if ! git diff --cached --quiet; then
+            if ! git diff --cached --quiet -- site/last_sync.json; then
+              git commit -m "Magazine sync: $(date -u +%F) [run $GITHUB_RUN_ID]"
+            else
+              git commit -m 'Update magazine reader data'
+            fi
+            git push
+          fi
+      - name: Report sync status
+        env:
+          LIMIT: ${{ inputs.limit || '2' }}
+        run: python tools/report_sync.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
