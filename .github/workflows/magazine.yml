@@ -8,7 +8,11 @@ on:
         type: choice
         options: ['0','1','2','3','5']
       ocr:
-        description: '轉換未校對 OCR 大字文字（較慢）'
+        description: '執行 V2.9.2 OCR 智慧校正（未人工校對）'
+        default: false
+        type: boolean
+      ocr_existing:
+        description: '只重新辨識已上架圖片，不連官網；建議舊刊補校正使用'
         default: false
         type: boolean
       issue:
@@ -39,12 +43,31 @@ jobs:
       - name: Install renderer and OCR
         run: |
           sudo apt-get update
-          sudo apt-get install -y tesseract-ocr tesseract-ocr-chi-tra tesseract-ocr-chi-tra-vert
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-eng tesseract-ocr-chi-tra tesseract-ocr-chi-tra-vert
           pip install -r requirements.txt
+      - name: Install high-accuracy OCR models
+        if: ${{ github.event_name == 'schedule' || inputs.ocr || inputs.ocr_existing }}
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/tessdata-best"
+          ok=1
+          for lang in chi_tra chi_tra_vert eng; do
+            curl --fail --location --retry 3 --connect-timeout 15 --max-time 120 \
+              "https://raw.githubusercontent.com/tesseract-ocr/tessdata_best/4.1.0/$lang.traineddata" \
+              -o "$RUNNER_TEMP/tessdata-best/$lang.traineddata" || ok=0
+          done
+          if [[ "$ok" == 1 ]]; then
+            echo "TESSDATA_PREFIX=$RUNNER_TEMP/tessdata-best" >> "$GITHUB_ENV"
+            echo "TENDBC_OCR_MODEL=tessdata_best-4.1.0" >> "$GITHUB_ENV"
+          else
+            echo '::warning::高精度模型取得失敗，改用系統繁體中文模型。'
+            echo 'TENDBC_OCR_MODEL=system' >> "$GITHUB_ENV"
+          fi
       - name: Sync and convert
         env:
           LIMIT: ${{ inputs.limit || '2' }}
           OCR: ${{ github.event_name == 'schedule' || inputs.ocr }}
+          OCR_EXISTING: ${{ inputs.ocr_existing }}
           ISSUE: ${{ inputs.issue }}
           REFRESH: ${{ inputs.refresh }}
         shell: bash
@@ -52,6 +75,7 @@ jobs:
           args=(--limit "$LIMIT")
           if [[ "$LIMIT" == "0" ]]; then args+=(--offline); fi
           if [[ "$OCR" == 'true' ]]; then args+=(--ocr); fi
+          if [[ "$OCR_EXISTING" == 'true' && "$LIMIT" != "0" ]]; then args+=(--ocr-existing); fi
           if [[ -n "$ISSUE" ]]; then [[ "$ISSUE" =~ ^20[0-9]{2}-(0[1-9]|1[0-2])$ ]] || exit 1; args+=(--issue "$ISSUE"); fi
           if [[ "$REFRESH" == 'true' && -n "$ISSUE" ]]; then args+=(--refresh); fi
           python tools/build.py "${args[@]}"
@@ -71,6 +95,7 @@ jobs:
       - name: Report sync status
         env:
           LIMIT: ${{ inputs.limit || '2' }}
+          OCR_EXISTING: ${{ inputs.ocr_existing }}
         run: python tools/report_sync.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
