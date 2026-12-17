@@ -180,9 +180,11 @@
     "bookId": "df_17405",
     "sourceType": "DearFlip",
     "id": "2025-12",
-    "ready": false,
-    "pages": 0,
-    "ocrPages": 0
+    "ready": true,
+    "pages": 36,
+    "ocrPages": 36,
+    "manifest": "issues/2025-12/issue.json",
+    "preview": "issues/2025-12/001.webp"
   },
   {
     "year": 2025,
@@ -195,9 +197,11 @@
     "bookId": "df_17331",
     "sourceType": "DearFlip",
     "id": "2025-11",
-    "ready": false,
-    "pages": 0,
-    "ocrPages": 0
+    "ready": true,
+    "pages": 35,
+    "ocrPages": 35,
+    "manifest": "issues/2025-11/issue.json",
+    "preview": "issues/2025-11/001.webp"
   },
   {
     "year": 2025,
@@ -210,9 +214,11 @@
     "bookId": "df_17269",
     "sourceType": "DearFlip",
     "id": "2025-10",
-    "ready": false,
-    "pages": 0,
-    "ocrPages": 0
+    "ready": true,
+    "pages": 37,
+    "ocrPages": 37,
+    "manifest": "issues/2025-10/issue.json",
+    "preview": "issues/2025-10/001.webp"
   },
   {
     "year": 2025,
@@ -225,9 +231,11 @@
     "bookId": "df_17151",
     "sourceType": "DearFlip",
     "id": "2025-09",
-    "ready": false,
-    "pages": 0,
-    "ocrPages": 0
+    "ready": true,
+    "pages": 36,
+    "ocrPages": 36,
+    "manifest": "issues/2025-09/issue.json",
+    "preview": "issues/2025-09/001.webp"
   },
   {
     "year": 2025,
@@ -240,9 +248,11 @@
     "bookId": "df_16902",
     "sourceType": "DearFlip",
     "id": "2025-08",
-    "ready": false,
-    "pages": 0,
-    "ocrPages": 0
+    "ready": true,
+    "pages": 36,
+    "ocrPages": 36,
+    "manifest": "issues/2025-08/issue.json",
+    "preview": "issues/2025-08/001.webp"
   },
   {
     "year": 2025,
