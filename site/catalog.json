@@ -14,7 +14,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2026-10/issue.json",
-    "preview": "issues/2026-10/001.webp"
+    "preview": "issues/2026-10/001.webp",
+    "ocrVersion": "2.9.2",
+    "ocrAttemptedPages": 36,
+    "ocrRetainedPages": 36,
+    "ocrNeedsReview": 36
   },
   {
     "year": 2026,
@@ -31,7 +35,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2026-09/issue.json",
-    "preview": "issues/2026-09/001.webp"
+    "preview": "issues/2026-09/001.webp",
+    "ocrVersion": "2.9.2",
+    "ocrAttemptedPages": 36,
+    "ocrRetainedPages": 36,
+    "ocrNeedsReview": 36
   },
   {
     "year": 2026,
@@ -48,7 +56,11 @@
     "pages": 38,
     "ocrPages": 38,
     "manifest": "issues/2026-08/issue.json",
-    "preview": "issues/2026-08/001.webp"
+    "preview": "issues/2026-08/001.webp",
+    "ocrVersion": "2.9.2",
+    "ocrAttemptedPages": 38,
+    "ocrRetainedPages": 38,
+    "ocrNeedsReview": 38
   },
   {
     "year": 2026,
@@ -65,7 +77,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2026-07/issue.json",
-    "preview": "issues/2026-07/001.webp"
+    "preview": "issues/2026-07/001.webp",
+    "ocrVersion": "2.9.2",
+    "ocrAttemptedPages": 36,
+    "ocrRetainedPages": 36,
+    "ocrNeedsReview": 36
   },
   {
     "year": 2026,
@@ -82,7 +98,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2026-06/issue.json",
-    "preview": "issues/2026-06/001.webp"
+    "preview": "issues/2026-06/001.webp",
+    "ocrVersion": "2.9.2",
+    "ocrAttemptedPages": 36,
+    "ocrRetainedPages": 36,
+    "ocrNeedsReview": 36
   },
   {
     "year": 2026,
@@ -99,7 +119,11 @@
     "pages": 38,
     "ocrPages": 38,
     "manifest": "issues/2026-05/issue.json",
-    "preview": "issues/2026-05/001.webp"
+    "preview": "issues/2026-05/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2026,
@@ -116,7 +140,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2026-04/issue.json",
-    "preview": "issues/2026-04/001.webp"
+    "preview": "issues/2026-04/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2026,
@@ -133,7 +161,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2026-03/issue.json",
-    "preview": "issues/2026-03/001.webp"
+    "preview": "issues/2026-03/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2026,
@@ -150,7 +182,11 @@
     "pages": 34,
     "ocrPages": 34,
     "manifest": "issues/2026-02/issue.json",
-    "preview": "issues/2026-02/001.webp"
+    "preview": "issues/2026-02/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2026,
@@ -167,7 +203,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2026-01/issue.json",
-    "preview": "issues/2026-01/001.webp"
+    "preview": "issues/2026-01/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -184,7 +224,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2025-12/issue.json",
-    "preview": "issues/2025-12/001.webp"
+    "preview": "issues/2025-12/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -201,7 +245,11 @@
     "pages": 35,
     "ocrPages": 35,
     "manifest": "issues/2025-11/issue.json",
-    "preview": "issues/2025-11/001.webp"
+    "preview": "issues/2025-11/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -218,7 +266,11 @@
     "pages": 37,
     "ocrPages": 37,
     "manifest": "issues/2025-10/issue.json",
-    "preview": "issues/2025-10/001.webp"
+    "preview": "issues/2025-10/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -235,7 +287,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2025-09/issue.json",
-    "preview": "issues/2025-09/001.webp"
+    "preview": "issues/2025-09/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -252,7 +308,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2025-08/issue.json",
-    "preview": "issues/2025-08/001.webp"
+    "preview": "issues/2025-08/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -269,7 +329,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2025-07/issue.json",
-    "preview": "issues/2025-07/001.webp"
+    "preview": "issues/2025-07/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -286,7 +350,11 @@
     "pages": 35,
     "ocrPages": 35,
     "manifest": "issues/2025-06/issue.json",
-    "preview": "issues/2025-06/001.webp"
+    "preview": "issues/2025-06/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -318,7 +386,11 @@
     "pages": 36,
     "ocrPages": 35,
     "manifest": "issues/2025-04/issue.json",
-    "preview": "issues/2025-04/001.webp"
+    "preview": "issues/2025-04/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -335,7 +407,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2025-03/issue.json",
-    "preview": "issues/2025-03/001.webp"
+    "preview": "issues/2025-03/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -352,7 +428,11 @@
     "pages": 36,
     "ocrPages": 35,
     "manifest": "issues/2025-02/issue.json",
-    "preview": "issues/2025-02/001.webp"
+    "preview": "issues/2025-02/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2025,
@@ -369,7 +449,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2025-01/issue.json",
-    "preview": "issues/2025-01/001.webp"
+    "preview": "issues/2025-01/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2024,
@@ -386,7 +470,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2024-12/issue.json",
-    "preview": "issues/2024-12/001.webp"
+    "preview": "issues/2024-12/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2024,
@@ -403,7 +491,11 @@
     "pages": 36,
     "ocrPages": 36,
     "manifest": "issues/2024-11/issue.json",
-    "preview": "issues/2024-11/001.webp"
+    "preview": "issues/2024-11/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   },
   {
     "year": 2024,
@@ -420,6 +512,10 @@
     "pages": 34,
     "ocrPages": 34,
     "manifest": "issues/2024-10/issue.json",
-    "preview": "issues/2024-10/001.webp"
+    "preview": "issues/2024-10/001.webp",
+    "ocrVersion": "",
+    "ocrAttemptedPages": 0,
+    "ocrRetainedPages": 0,
+    "ocrNeedsReview": 0
   }
 ]
