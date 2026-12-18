@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": "2.9.2",
-  "started_at": "2026-12-17T22:56:35.334464+00:00",
+  "started_at": "2026-12-18T22:55:28.016235+00:00",
   "trigger": "schedule",
-  "run_id": "50177840903",
+  "run_id": "50405720230",
   "years_ok": [
     2026,
     2025,
@@ -12,12 +12,9 @@
   "years_failed": [],
   "catalog_ok": true,
   "attempted": [
-    "2025-05",
-    "2025-07"
+    "2025-05"
   ],
-  "converted": [
-    "2025-07"
-  ],
+  "converted": [],
   "failed": [
     "2025-05"
   ],
@@ -25,13 +22,11 @@
   "requested_issue": null,
   "ocr_requested": true,
   "ocr_existing": false,
-  "ocr_upgraded": [
-    "2025-07"
-  ],
+  "ocr_upgraded": [],
   "failure_details": {
     "2025-05": "PDF 超過 150 MiB"
   },
-  "finished_at": "2026-12-17T23:03:44.834740+00:00",
+  "finished_at": "2026-12-18T22:55:32.561054+00:00",
   "result": "partial",
   "errors": 1,
   "total": 25,
