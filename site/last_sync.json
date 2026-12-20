@@ -1,12 +1,16 @@
 {
   "schema": 1,
   "version": "2.9.2",
-  "started_at": "2026-12-19T22:23:23.343522+00:00",
+  "started_at": "2026-12-20T22:36:21.489091+00:00",
   "trigger": "schedule",
-  "run_id": "50547320684",
-  "years_ok": [],
+  "run_id": "50689390962",
+  "years_ok": [
+    2026,
+    2025,
+    2024
+  ],
   "years_failed": [],
-  "catalog_ok": false,
+  "catalog_ok": true,
   "attempted": [
     "2025-05"
   ],
@@ -20,11 +24,11 @@
   "ocr_existing": false,
   "ocr_upgraded": [],
   "failure_details": {
-    "2025-05": "HTTPSConnectionPool(host='tdbc.org.tw', port=443): Max retries exceeded with url: /wp-content/uploads/%E5%B0%81%E9%9D%A2-2-1.pdf (Caused by NewConnectionError(\"HTTPSConnection(host='tdbc.org.tw', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+    "2025-05": "PDF 超過 150 MiB"
   },
-  "finished_at": "2026-12-19T22:24:24.749259+00:00",
-  "result": "failed",
-  "errors": 2,
+  "finished_at": "2026-12-20T22:36:24.544469+00:00",
+  "result": "partial",
+  "errors": 1,
   "total": 25,
   "ready": 24,
   "new_issues": [],
