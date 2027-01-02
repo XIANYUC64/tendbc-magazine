@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "version": "2.9.2",
-  "started_at": "2027-01-01T00:50:03.677541+00:00",
+  "started_at": "2027-01-02T00:50:08.226557+00:00",
   "trigger": "schedule",
-  "run_id": "53064774346",
+  "run_id": "53225343239",
   "years_ok": [
     2026,
     2025,
@@ -26,7 +26,7 @@
   "failure_details": {
     "2025-05": "PDF 超過 150 MiB"
   },
-  "finished_at": "2027-01-01T00:50:08.241595+00:00",
+  "finished_at": "2027-01-02T00:50:12.420249+00:00",
   "result": "partial",
   "errors": 1,
   "total": 25,
